@@ -44,7 +44,7 @@
 
     <div class="case-stats">
       <div class="case-stat"><b>2</b><span>independent systems</span></div>
-      <div class="case-stat"><b>1,700+</b><span>automated tests, run on every change</span></div>
+      <div class="case-stat"><b>2,400+</b><span>automated tests, run on every change</span></div>
       <div class="case-stat"><b>200+</b><span>commits in the first four days</span></div>
       <div class="case-stat"><b>24/7</b><span>running in Docker, restarts itself after a crash or reboot</span></div>
     </div>
@@ -52,13 +52,13 @@
     <h2>Where it started</h2>
     <p>
       It started as a bare-bones starter prompt I found on X. The first bot Claude Code built from it ran, but it
-      didn't really work. Over 200+ commits I turned it into two full systems with testing, monitoring, reporting
+      didn't really work. Starting with 200+ commits in the first four days, I turned it into two full systems with testing, monitoring, reporting
       and backups, running around the clock.
     </p>
 
     <h2>Pretend money only</h2>
     <p>
-      The bots read public market data and trade pretend money. No brokerage account or keys are connected.
+      These two bots read market data and trade pretend money. Neither one is connected to a brokerage account or trading keys.
     </p>
 
     <h2>What they do</h2>
@@ -75,6 +75,15 @@
       <li><strong>Daily and weekly reports</strong>, plus phone notifications when something needs attention.</li>
       <li><strong>Nightly verified backups</strong> stored off the main drive, with alerts if they go stale and a written restore procedure.</li>
       <li><strong>Plain-English operating docs</strong> so a non-programmer (me) can run, pause, deploy and recover it.</li>
+      <li><strong>Restarts itself.</strong> A watchdog restarts a stopped bot, or Docker itself, on its own and sends a phone alert when it does.</li>
+      <li><strong>Polite with data sources.</strong> If a data source refuses or rate-limits one of the bots, it pauses that source and backs off
+        instead of working around it. The pause shows on the dashboard and on my phone.</li>
+      <li><strong>Rules before results.</strong> One bot pre-registers its research: each study's rules are written down first and checked by an
+        independent second AI before any data is looked at. Then the study runs exactly once.</li>
+      <li><strong>A private phone hub.</strong> One page with every project's dashboard and a ticket inbox, reachable only over a private
+        network.</li>
+      <li><strong>Shares one PC with other AI sessions.</strong> Written house rules (one heavy job at a time, quiet hours) and a live memory
+        watch that warns before the PC runs low.</li>
     </ul>
 
     <h2>My role</h2>
