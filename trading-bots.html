@@ -6,7 +6,7 @@
 <title>Paper-Trading Research Bots — Skylar Knapp</title>
 <meta name="description" content="Case study: two always-on paper-trading research systems built with Claude Code, built to run on their own and stay safe.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Two trading bots that have to prove themselves on paper first">
+<meta property="og:title" content="Two always-on research bots that trade pretend money">
 <meta property="og:description" content="Case study by Skylar Knapp: two always-on paper-trading research systems built with Claude Code.">
 <meta property="og:image" content="https://skylarknapp.com/assets/og.png">
 <meta property="og:url" content="https://skylarknapp.com/trading-bots.html">
@@ -58,7 +58,9 @@
 
     <h2>Pretend money only</h2>
     <p>
-      These two bots read market data and trade pretend money. Neither one is connected to a brokerage account or trading keys.
+      Both bots read market data and trade pretend money only. One of them has a read-only link to a brokerage
+      account: once a day it reads the account's balances and positions. That link can't place, preview or cancel
+      orders, and it can't move money. Its order limit is set to zero. The other bot has no brokerage connection at all.
     </p>
 
     <h2>What they do</h2>
@@ -101,7 +103,7 @@
       <p><strong>Why the code isn't public:</strong> the strategies, settings and findings are my own research, so the
       repositories are private. This page covers how the systems are built and run, not what they trade or how well
       it's going. I'm happy to walk through the architecture in an interview.</p>
-      <p>Nothing here is financial advice. These are research tools that use pretend money.</p>
+      <p>Nothing here is financial advice. These are research tools, and they only trade pretend money.</p>
     </div>
 
     <p><strong>Stack:</strong> Python · Docker · GitHub Actions CI · automated testing · live web dashboards · Claude Code</p>
