@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Verses Across Social Accounts — Skylar Knapp</title>
-<meta name="description" content="Case study: a Claude Code setup that turns Verses Across releases into reviewed posts across four social accounts.">
+<title>How Claude runs my socials — Skylar Knapp</title>
+<meta name="description" content="Case study: a Claude Code setup that turns app releases into reviewed posts for Verses Across, SkiesAcross and my own accounts across six platforms.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="How Claude runs the Verses Across socials">
-<meta property="og:description" content="Case study by Skylar Knapp: release notes become reviewed posts across four accounts.">
+<meta property="og:description" content="Case study by Skylar Knapp: release notes become reviewed posts across six platforms.">
 <meta property="og:image" content="https://skylarknapp.com/assets/og.png">
 <meta property="og:url" content="https://skylarknapp.com/social-automation.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,15 +35,16 @@
 <main>
   <article class="wrap case-study">
     <p class="project-tag">Case study · AI automation</p>
-    <h1>How Claude runs the Verses Across socials</h1>
+    <h1>How Claude runs my socials</h1>
     <p class="hero-sub">
-      My brother and I built <a href="https://versesacross.com">Verses Across</a>, a free app for reading the world's
+      It started with <a href="https://versesacross.com">Verses Across</a>, a free app my brother and I built for reading the world's
       scriptures side by side. Once it was live, it needed people to actually find it. So I set Claude Code up to run
-      its Instagram, TikTok, YouTube and Facebook Page, and I had a second model check every post before it goes out.
+      its Instagram, TikTok, YouTube and Facebook Page, with a second model checking every post before it goes out.
+      The same setup now also runs <a href="https://skiesacross.com">SkiesAcross</a> (plus its Pinterest) and my own X and LinkedIn.
     </p>
 
     <div class="case-stats">
-      <div class="case-stat"><b>4</b><span>accounts: Instagram, TikTok, YouTube, Facebook Page</span></div>
+      <div class="case-stat"><b>6</b><span>platforms: Instagram, TikTok, YouTube, Facebook, X, LinkedIn (plus Pinterest)</span></div>
       <div class="case-stat"><b>2×</b><span>check-ins a day</span></div>
       <div class="case-stat"><b>2</b><span>models on every post: one writes it, one checks it</span></div>
       <div class="case-stat"><b>1</b><span>person who OKs anything sensitive: me</span></div>
@@ -51,8 +52,9 @@
 
     <h2>How it works</h2>
     <p>
-      The app and the social media each have their own Claude Code session. When the app session ships something, it
-      sends the social session a quick note: what changed and what's OK to say about it. The social session takes it from
+      Each app and the social media have their own Claude Code session. When an app session ships something, it
+      sends the social session a quick note: what changed and what's OK to say about it. For SkiesAcross, the app session
+      also makes the card videos and their meaning lines, and the social session posts them. The social session takes it from
       there. It figures out what clip to record, writes the caption, and puts it on the schedule for each account.
     </p>
 
@@ -62,9 +64,10 @@
         anything that shows reading progress, it'll use a made-up demo profile, not a real person's data.</li>
       <li><strong>The captions.</strong> Everything comes from what actually shipped. Scripture text gets pulled straight
         from the app's own files, never from memory, and the source and translator are named.</li>
-      <li><strong>The posting.</strong> Claude drives the browser: uploads the clip and fills in the caption.</li>
-      <li><strong>The check-ins.</strong> Twice a day it goes through the schedule, reads comments, and lets me know
-        about anything that needs me.</li>
+      <li><strong>The posting.</strong> Facebook, Instagram and YouTube go through their official APIs (Meta Graph API, YouTube Data API); the rest, Claude does in the browser.</li>
+      <li><strong>The check-ins.</strong> Twice a day it goes through the schedule, reads comments and answers the simple
+        ones through the same APIs, and flags anything that needs me. Anything heavy (grief, health, money, legal) gets no
+        auto-reply; it comes to me.</li>
       <li><strong>The setup.</strong> It set up the channel and profile pages, plus contact, support, feedback and privacy
         emails for the app that all land in one inbox, sorted into folders.</li>
     </ul>
@@ -94,7 +97,7 @@
       day-to-day.
     </p>
 
-    <p><strong>Stack:</strong> Claude Code · Claude in Chrome · a Fable reviewer · Node.js clip scripts · ffmpeg · Cloudflare Email Routing</p>
+    <p><strong>Stack:</strong> Claude Code · Meta Graph API · YouTube Data API · Claude in Chrome · a Fable reviewer · Node.js clip scripts · ffmpeg · Cloudflare Email Routing</p>
 
     <p><a href="index.html#work" class="project-link">← Back to all work</a></p>
   </article>

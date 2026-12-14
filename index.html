@@ -3,265 +3,236 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Skylar Knapp — AI Automation Builder (Claude Code)</title>
-<meta name="description" content="Skylar Knapp builds working websites, apps and always-on automations with Claude Code, including a free multilingual scripture-study app and an astrology and tarot web app. Open to remote implementation, solutions and AI automation roles.">
+<title>Skylar Knapp: apps and AI systems built with Claude Code</title>
+<meta name="description" content="Skylar Knapp builds apps, automations and AI systems with Claude Code: a free multilingual scripture app, an astrology and tarot app on NASA JPL data, always-on research systems and a small-business hub. Open to implementation, solutions and AI automation roles.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Skylar Knapp — AI Automation Builder (Claude Code)">
-<meta property="og:description" content="I build websites, apps and always-on automations with Claude Code. Open to remote implementation, solutions and AI automation roles.">
+<meta property="og:title" content="Skylar Knapp: apps and AI systems built with Claude Code">
+<meta property="og:description" content="Apps, automations and AI systems built with Claude Code. Open to implementation, solutions and AI automation roles.">
 <meta property="og:image" content="https://skylarknapp.com/assets/og.png">
 <meta property="og:url" content="https://skylarknapp.com/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a href="#top" class="wordmark">SK<span class="dot">.</span></a>
-    <nav class="main-nav" id="main-nav">
-      <a href="#work">Work</a>
-      <a href="#how">How I work</a>
-      <a href="#about">About</a>
-      <a href="#resume">Resume</a>
-      <a href="#contact" class="nav-cta">Contact</a>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#top"><span class="mono">sk</span> Skylar Knapp</a>
+    <nav aria-label="Main">
+      <a href="#work">Selected work</a><a href="#about">About</a><a href="#index">Project index</a><a href="assets/resume.pdf">Resume PDF</a>
+      <button id="theme" type="button">Dark mode</button>
+      <a class="pill" href="#contact">Contact</a>
     </nav>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
   </div>
 </header>
 
-<main id="top">
+<main id="main">
+<section class="hero band" id="top">
+  <div class="copy">
+    <p class="kicker">Independent builder · Claude Code · South Carolina</p>
+    <h1>I build apps and AI systems <em>with Claude Code.</em></h1>
+    <p class="lead">I'm Skylar Knapp. I spent 4.5 years in technical support (ranked #1 in my department, then a supervisor) and two years as an HVAC technician. Since October 2026 I've shipped a free scripture app in 16 languages, an astrology app on NASA JPL data, always-on research systems with 2,400+ tests, a small-business hub and a catalog of AI music.</p>
+    <div class="ctas"><a class="button" href="#work">Explore my work <span aria-hidden="true">↘</span></a><a class="text" href="#try">Try the work</a></div>
+  </div>
+  <div class="stack">
+    <figure class="shot s1"><img src="assets/skies-tarot.jpg" alt=""></figure>
+    <figure class="shot s2"><img src="assets/va.jpg" alt=""></figure>
+  </div>
+</section>
 
-  <section class="hero wrap">
-    <h1>I build apps, automations and AI tools with Claude Code.</h1>
-    <p class="hero-sub">
-      I'm Skylar, in South Carolina. I spent 4.5 years in technical support (ranked #1 in my department, then a supervisor)
-      and two years as an HVAC technician. Since October 2026 I've shipped a free multilingual scripture app, an astrology and tarot
-      web app, a platform for small trade businesses, two always-on research systems with 2,400+
-      automated tests, and a catalog of AI music.
-    </p>
-    <div class="hero-actions">
-      <a href="#work" class="btn btn-primary">See my work</a>
-      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+<section class="figs band" aria-label="In numbers">
+  <div><b>7</b><span>public websites</span></div>
+  <div><b>216</b><span>scripture versions in Verses Across</span></div>
+  <div><b>2,400+</b><span>automated tests in the research systems</span></div>
+  <div><b>117</b><span>end-to-end checks on the business hub</span></div>
+</section>
+
+<section class="try band" id="try">
+  <div class="head"><h2>Try the work.</h2><p>Everything here is live. Pick one, then open it.</p></div>
+  <div class="tabs" role="tablist" aria-label="Live projects">
+    <button type="button" role="tab" aria-selected="true" aria-controls="p-va" id="t-va">Verses Across</button>
+    <button type="button" role="tab" aria-selected="false" aria-controls="p-skies" id="t-skies">SkiesAcross</button>
+    <button type="button" role="tab" aria-selected="false" aria-controls="p-music" id="t-music">Made of You</button>
+  </div>
+  <div class="panel" role="tabpanel" id="p-va" aria-labelledby="t-va">
+    <div class="ptext">
+      <p class="tag">Free scripture app</p>
+      <h3>Read the world's scriptures side by side</h3>
+      <p>216 versions of 156 works in 16 languages, from the Bible and Quran to the Pali Canon and Tao Te Ching, including right-to-left Hebrew and Arabic. Tap a word for the Hebrew or Greek behind it, listen along, or take a study path.</p>
+      <a class="button" href="https://versesacross.com">Open VersesAcross.com <span aria-hidden="true">↗</span></a>
     </div>
-  </section>
+    <img src="assets/va.jpg" alt="Verses Across study lab with study paths and a speed reader">
+  </div>
+  <div class="panel" role="tabpanel" id="p-skies" aria-labelledby="t-skies" hidden>
+    <div class="ptext">
+      <p class="tag">Astrology and tarot app</p>
+      <h3>A birth chart from the real sky</h3>
+      <p>Planet positions come straight from NASA JPL's DE440 data, not a licensed library. Draw a card of the day from a 78-card deck painted for the app, or build your chart and see the sky the moment you arrived.</p>
+      <a class="button" href="https://skiesacross.com">Open SkiesAcross.com <span aria-hidden="true">↗</span></a>
+    </div>
+    <img src="assets/skies-chart.jpg" alt="SkiesAcross birth chart form over a starry sky">
+  </div>
+  <div class="panel" role="tabpanel" id="p-music" aria-labelledby="t-music" hidden>
+    <div class="ptext">
+      <p class="tag">AI music video · SkAI</p>
+      <h3>"Made of You," a 3:30 music video</h3>
+      <p>Aurelia Stone is an AI singer I created. The song was made in Suno and the shots in Runway; the edit, timing, lip-sync checks and face-match checks were done in code with Claude as co-producer.</p>
+      <a class="button" href="https://youtu.be/8cerJpo-TPY">Watch on YouTube <span aria-hidden="true">↗</span></a>
+    </div>
+    <img src="assets/made-of-you.jpg" alt="Made of You thumbnail: Aurelia Stone, a marble singer, in a sunlit field">
+  </div>
+</section>
 
-  <section id="work" class="section">
-    <div class="wrap">
-      <h2 class="section-title">Work</h2>
-      <p class="section-lede">The projects I'm proudest of, all built with Claude Code.</p>
-
-      <div class="project-grid project-grid-featured">
-
-        <article class="project-card" data-tag="app">
-          <div class="project-card-body">
-            <p class="project-tag">Free public app</p>
-            <h3>Verses Across</h3>
-            <p>A free scripture-study app: read texts side by side in many languages, in columns or verse by verse,
-            on desktop or phone. It now holds 146 versions of 109 sacred works from 19 traditions in 15 languages, from the Bible and Quran to the
-            Pali Canon and Tao Te Ching, including right-to-left Hebrew and Arabic. Readers can listen along, tap a word to see the Hebrew or Greek behind it, compare similar verses across traditions, and download versions and audio to read offline. Newest: a Study lab with a speed reader, word journeys and a Time and place map, plus study groups with badges.</p>
-            <p>Texts are imported by repeatable scripts from license-verified public-domain sources. Where no free
-            English version existed (Mencius, the full Popol Vuh), an AI translation is included and clearly labelled. Verse numbering differences between traditions are mapped, so translations line
-            up correctly or show an honest gap.</p>
-            <ul class="project-stack">
-              <li>Next.js</li><li>TypeScript</li><li>Cloudflare Workers</li><li>Data import pipeline</li><li>Licensing review</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://versesacross.com" class="project-link">Try it live at VersesAcross.com →</a>
-              <a href="https://github.com/sknapp1991/verses-across" class="project-link">View repo →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-tag="app">
-          <div class="project-card-body">
-            <p class="project-tag">Web app · in progress</p>
-            <h3>SkiesAcross</h3>
-            <p>An astrology and tarot web app built around your real birth chart. Planet positions come straight from NASA JPL's
-            DE440 data instead of a licensed library. It has a card of the day, relationship and group charts (synastry, composite,
-            groups of up to six), a 78-card tarot deck painted for the app, readings read aloud by an AI voice, and a 120-page
-            learning library.</p>
-            <p>It runs as a real business under my LLC: Stripe payments set up, a monthly newsletter, privacy and terms pages, a bot
-            check on the AI guide, and private profiles stored encrypted. Still being refined before a wider launch.</p>
-            <ul class="project-stack">
-              <li>Cloudflare Workers</li><li>JPL DE440</li><li>Stripe</li><li>Turnstile</li><li>AI voice</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://skiesacross.com" class="project-link">Visit SkiesAcross.com →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-tag="automation">
-          <div class="project-card-body">
-            <p class="project-tag">Always-on data systems</p>
-            <h3>Paper-trading research bots</h3>
-            <p>Two research systems that watch live market data around the clock and trade pretend money.</p>
-            <p>They started from a bare-bones starter prompt that didn't work. Now they're full systems with 2,400+ tests,
-            live dashboards, daily reports, verified backups and phone alerts.</p>
-            <ul class="project-stack">
-              <li>Python</li><li>Docker</li><li>GitHub Actions CI</li><li>Live dashboards</li><li>Monitoring</li>
-            </ul>
-            <div class="project-links">
-              <a href="trading-bots.html" class="project-link">Read the case study →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-tag="automation">
-          <div class="project-card-body">
-            <p class="project-tag">AI automation</p>
-            <h3>Claude runs the Verses Across socials</h3>
-            <p>A Claude Code setup that turns what ships in the app into clips and posts for Instagram, TikTok, YouTube and
-            Facebook, with a second model checking every post before it goes out.</p>
-            <ul class="project-stack">
-              <li>Claude Code</li><li>Claude in Chrome</li><li>Fable reviewer</li><li>Node.js</li><li>ffmpeg</li>
-            </ul>
-            <div class="project-links">
-              <a href="social-automation.html" class="project-link">Read the case study →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-tag="creative">
-          <div class="project-card-body">
-            <p class="project-tag">AI music · SkAI</p>
-            <h3>SkAI: songs, mixes and music videos</h3>
-            <p>I make music as SkAI with Aurelia Stone, an AI singer I created, and Claude as co-producer. That includes
-            the 3:30 "Made of You" video (song in Suno, shots in Runway, edit and timing in code, automated lip-sync and
-            face-match checks), a dance mix with a code-built visualizer, and a pixel-art video rendered on my own GPU.</p>
-            <ul class="project-stack">
-              <li>Suno</li><li>Runway</li><li>ComfyUI</li><li>ffmpeg</li><li>Python</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://youtu.be/8cerJpo-TPY" class="project-link">Watch "Made of You" →</a>
-              <a href="https://soundcloud.com/skaimakes" class="project-link">SkAI on SoundCloud →</a>
-              <a href="https://www.youtube.com/@aureliastonemusic" class="project-link">Aurelia on YouTube →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-tag="automation">
-          <div class="project-card-body">
-            <p class="project-tag">Small-business platform · first pilot</p>
-            <h3>A private hub where a business talks to Claude</h3>
-            <p>One hosted hub built to serve many small businesses, each walled off from the others. The owner and their team
-            send requests with photos or videos, and the thread reads like a chat. A Claude Code session watches the hub
-            and answers within about a minute.</p>
-            <p>Changes come with preview links and two levels of approval: the owner OKs everyday changes, and deeper
-            infrastructure changes need an admin passkey (Face ID or fingerprint) tied to that exact item. It also has a roadmap people can
-            vote on, a dashboard with an hourly site check, an audit log, and every version of the business's files.
-            117 automated end-to-end checks cover things like one business never seeing another's data. A second-model
-            review caught a race in approvals before launch; it was fixed and retested.</p>
-            <p>The first pilot is a friend's side business: he's a working HVAC tech, and I built his website, a 17-page
-            homeowner troubleshooting guide he sells, and his request hub.</p>
-            <ul class="project-stack">
-              <li>Claude Code</li><li>Cloudflare Workers</li><li>D1 + R2</li><li>Cloudflare Access</li><li>Passkeys (WebAuthn)</li><li>End-to-end tests</li>
-            </ul>
-          </div>
-        </article>
-
+<section class="band" id="work">
+  <div class="head"><h2>Selected work</h2><p>Six projects, from a free app in 16 languages to systems that run on their own around the clock.</p></div>
+  <div class="chips" role="group" aria-label="Filter projects">
+    <button type="button" class="on" aria-pressed="true" data-f="all">All work <span>6</span></button>
+    <button type="button" aria-pressed="false" data-f="app">Apps <span>2</span></button>
+    <button type="button" aria-pressed="false" data-f="auto">AI &amp; automation <span>3</span></button>
+    <button type="button" aria-pressed="false" data-f="music">Music <span>1</span></button>
+  </div>
+  <div class="cards">
+    <article data-t="app">
+      <img src="assets/va-pop.jpg" alt="Verses Across: the Bible in everyday life">
+      <div class="body">
+        <p class="tag">Free public app</p>
+        <h3>Verses Across</h3>
+        <p>Read sacred texts side by side in many languages, in columns or verse by verse, on desktop or phone. 216 versions of 156 works from 19 traditions in 16 languages.</p>
+        <details><summary>How it's built</summary>
+          <p>Texts are imported by repeatable scripts from license-verified public-domain sources. Where no free English version existed (Mencius, the full Popol Vuh), an AI translation is included and clearly labelled. Verse numbering differences between traditions are mapped, so translations line up or show an honest gap. Newest: a Study lab with a speed reader, word journeys and a Time and place map, plus study groups with badges and daily verse notifications.</p>
+        </details>
+        <p class="stack-l">Next.js · TypeScript · Cloudflare Workers · data pipeline</p>
+        <p class="foot"><span>Live</span><span><a href="https://versesacross.com">Site <span aria-hidden="true">↗</span></a> <a href="https://github.com/sknapp1991/verses-across">Repo <span aria-hidden="true">↗</span></a></span></p>
       </div>
-
-      <p class="also-built"><strong>Also built:</strong> CookingAcross (<a href="https://cookingacross.com">cookingacross.com</a>), my recipes as a phone web app (early), a storefront for my cousin's resale shop
-      (<a href="https://210thriftyninja.com">210thriftyninja.com</a>), a site for my resume service
-      (<a href="https://resumesbyskylar.com">resumesbyskylar.com</a>), and Library Across
-      (<a href="https://libraryacross.com">libraryacross.com</a>), 1,000+ classic public-domain books on the same codebase as Verses Across.</p>
-
-      <p class="also-built"><strong>Building now:</strong> a third-person dark-fantasy action RPG with light survival, in Godot 4, with an
-      original world and lore. Still early and not public yet.</p>
-
-    </div>
-  </section>
-
-  <section id="how" class="section section-alt">
-    <div class="wrap">
-      <h2 class="section-title">How I work</h2>
-      <p class="section-lede">Everything here is built with Claude Code. Instead of stacking more layers of agents on one project, I've started connecting separate projects sideways. Each runs in its own Claude session, but they keep a shared notebook of what they've learned and can message each other while they work. One project's fix becomes the other's head start.</p>
-      <div class="skills-grid">
-        <div class="skill-group">
-          <h3>Right model for each job</h3>
-          <p>Within a project, each model takes the job it does best: Fable reviews, Opus plans, Sonnet builds, Haiku fetches. Private or bulk work runs on local models on my own GPU (Ollama, ComfyUI). Bigger projects get built one phase at a time.</p>
-        </div>
-        <div class="skill-group">
-          <h3>Use it myself</h3>
-          <p>I run every version on my own desktop and phone, then go back with what's wrong or what's next.</p>
-        </div>
-        <div class="skill-group">
-          <h3>Let real data catch up</h3>
-          <p>Some projects can only go so far before they need real-world results. Those keep running and collecting, and the next step starts when there's enough to learn from.</p>
-        </div>
-        <div class="skill-group">
-          <h3>Keep it running</h3>
-          <p>Live on GitHub Pages, Cloudflare and Firebase, with tests, backups and alerts so things keep working when I'm not watching.</p>
-        </div>
+    </article>
+    <article data-t="app">
+      <img src="assets/skies-tarot.jpg" alt="SkiesAcross card of the day">
+      <div class="body">
+        <p class="tag">Web app under my LLC</p>
+        <h3>SkiesAcross</h3>
+        <p>Astrology and tarot built around your real birth chart, on NASA JPL DE440 data. Card of the day, relationship and group charts, a painted 78-card deck, readings read aloud and a 120-page learning library.</p>
+        <details><summary>How it's built</summary>
+          <p>It runs as a real business under E-Knapp LLC: Stripe checkout set up, a monthly newsletter, privacy and terms pages, a bot check on the AI guide, and private profiles stored encrypted. A paid subscription is next.</p>
+        </details>
+        <p class="stack-l">Cloudflare Workers · JPL DE440 · Stripe · Turnstile · AI voice</p>
+        <p class="foot"><span>Live</span><a href="https://skiesacross.com">Site <span aria-hidden="true">↗</span></a></p>
       </div>
-      <p class="built-with"><strong>Built with:</strong> Claude Code · Python · TypeScript / Next.js · HTML/CSS/JS · Node.js · Docker · GitHub Actions · Cloudflare · Firebase · FFmpeg · Ollama</p>
-    </div>
-  </section>
-
-  <section id="about" class="section">
-    <div class="wrap about-wrap">
-      <h2 class="section-title">About</h2>
-      <img src="assets/skylar.jpg" alt="Skylar Knapp" class="about-photo" width="180" height="180">
-      <p>
-        I'm Skylar Knapp. I build apps and automations with Claude Code. Before that I spent over four years in technical
-        support at Teleperformance (General Motors account), including supervising a team, where I learned to troubleshoot under pressure and explain technical
-        problems to people who just need them fixed. I ranked #1 in my department, then supervised new agents and wrote the
-        troubleshooting cheat sheet they trained on. After that I spent two years as an HVAC technician, so I know how a
-        trade business runs from the inside.
-      </p>
-      <p>
-        On my own time I started building with Claude, first simple websites for my cousin and me, then
-        bigger and bigger systems. What I'm good at isn't typing code. It's knowing what I want, describing it clearly,
-        and refining it round after round until it actually works. I genuinely enjoy finding out how far AI can go.
-      </p>
-      <p>
-        I run my projects through my own LLC, which I set up myself: EIN, business banking, Stripe, email and domains.
-        I'm looking for implementation, solutions and AI automation roles: taking a customer's real process, setting
-        the system up around it, and training the people who use it.
-      </p>
-    </div>
-  </section>
-
-  <section id="resume" class="section section-alt">
-    <div class="wrap resume-wrap">
-      <h2 class="section-title">Resume</h2>
-      <p class="section-lede">
-        Take a look, then download it if you'd like a copy.
-      </p>
-      <a href="assets/resume.pdf" target="_blank" rel="noopener" class="resume-preview-link">
-        <img src="assets/resume-preview.png" alt="Preview of Skylar Knapp's resume — click to open the full PDF" class="resume-preview-img">
-      </a>
-      <a href="assets/resume.pdf" class="btn btn-primary">Download resume (PDF)</a>
-    </div>
-  </section>
-
-  <section id="contact" class="section contact-section">
-    <div class="wrap">
-      <h2 class="section-title">Let's work together</h2>
-      <p class="section-lede">Open to full-time implementation, solutions and AI automation roles, remote (US) or hybrid in the Charlotte area.</p>
-      <div class="contact-links">
-        <a href="mailto:skylar@skylarknapp.com" class="btn btn-primary">Email me</a>
-        <a href="https://github.com/sknapp1991" class="btn btn-ghost" id="github-link">GitHub</a>
-        <a href="https://x.com/SkylarBuilds" class="btn btn-ghost">X</a>
-        <a href="https://www.linkedin.com/in/skylarknapp" class="btn btn-ghost">LinkedIn</a>
+    </article>
+    <article data-t="auto">
+      <div class="viz">
+        <b>2,400+</b><span>automated tests</span>
+        <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <span>Live dashboards · daily reports · verified backups · phone alerts</span>
       </div>
-    </div>
-  </section>
+      <div class="body">
+        <p class="tag">Always-on data systems</p>
+        <h3>Paper-trading research bots</h3>
+        <p>Two research systems that watch live market data around the clock and trade pretend money. They started from a bare-bones starter prompt that didn't work and grew into full systems.</p>
+        <p class="stack-l">Python · Docker · GitHub Actions CI · monitoring</p>
+        <p class="foot"><span>Running</span><a href="trading-bots.html">Case study <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </article>
+    <article data-t="auto">
+      <div class="viz">
+        <b>117</b><span>end-to-end checks</span>
+        <div class="steps" aria-hidden="true"><em>Request</em><em>Preview</em><em>Owner OK</em><em>Live</em></div>
+        <span>One hub, many businesses, each walled off from the others</span>
+      </div>
+      <div class="body">
+        <p class="tag">Small-business platform</p>
+        <h3>A private hub where a business talks to Claude</h3>
+        <p>The owner sends requests with photos or videos; a Claude Code session answers within about a minute. Changes come with preview links and two levels of approval, the deeper one behind a passkey.</p>
+        <details><summary>More</summary>
+          <p>It also has a roadmap people can vote on, a dashboard with an hourly site check, an audit log, and every version of the business's files. A second-model review caught a race in approvals before launch; it was fixed and retested. The first pilot is a friend's side business: he's a working HVAC tech, and I built his website, a 17-page homeowner troubleshooting guide he sells, and his request hub.</p>
+        </details>
+        <p class="stack-l">Cloudflare Workers · D1 + R2 · Access · passkeys</p>
+        <p class="foot"><span>First pilot</span><span></span></p>
+      </div>
+    </article>
+    <article data-t="auto">
+      <div class="viz">
+        <b>7</b><span>platforms from one setup</span>
+        <div class="steps" aria-hidden="true"><em>Something ships</em><em>Draft</em><em>Review</em><em>Post</em></div>
+        <span>A second model checks every post before it goes out</span>
+      </div>
+      <div class="body">
+        <p class="tag">AI automation</p>
+        <h3>Claude runs my socials</h3>
+        <p>A Claude Code setup that runs my X and LinkedIn plus the Verses Across and SkiesAcross pages on Facebook, Instagram, YouTube and TikTok, and SkiesAcross on Pinterest. It turns what ships into clips and posts, and answers comments through the Meta and YouTube APIs.</p>
+        <p class="stack-l">Claude Code · Meta Graph API · YouTube Data API · Node.js · ffmpeg</p>
+        <p class="foot"><span>Running</span><a href="social-automation.html">Case study <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </article>
+    <article data-t="music">
+      <img src="assets/made-of-you.jpg" alt="Made of You by Aurelia Stone">
+      <div class="body">
+        <p class="tag">AI music · SkAI</p>
+        <h3>SkAI: songs, mixes and music videos</h3>
+        <p>Music as SkAI with Aurelia Stone, an AI singer I created, and Claude as co-producer: the "Made of You" video, a dance mix with a code-built visualizer, and a pixel-art video rendered on my own GPU.</p>
+        <p class="stack-l">Suno · Runway · ComfyUI · ffmpeg · Python</p>
+        <p class="foot"><span>Released</span><span><a href="https://soundcloud.com/skaimakes">SoundCloud <span aria-hidden="true">↗</span></a> <a href="https://www.youtube.com/@aureliastonemusic">YouTube <span aria-hidden="true">↗</span></a></span></p>
+      </div>
+    </article>
+  </div>
+</section>
 
+<section class="band how" id="how">
+  <div class="head"><h2>How I work</h2><p>Each project runs in its own Claude session. They keep a shared notebook of what they've learned and can message each other while they work, so one project's fix becomes another's head start.</p></div>
+  <div class="ways">
+    <div><h3>Right model for each job</h3><p>Fable reviews, Opus plans, Sonnet builds, Haiku fetches. Private or bulk work runs on local models on my own GPU (Ollama, ComfyUI).</p></div>
+    <div><h3>Use it myself</h3><p>I run every version on my own desktop and phone, then go back with what's wrong or what's next.</p></div>
+    <div><h3>Let real data catch up</h3><p>Some projects can only go so far before they need real results. Those keep running and collecting until there's enough to learn from.</p></div>
+    <div><h3>Keep it running</h3><p>Live on GitHub Pages, Cloudflare and Firebase, with tests, backups and alerts so things keep working when I'm not watching.</p></div>
+  </div>
+</section>
+
+<section class="band" id="index">
+  <div class="head"><h2>Project index</h2><p>Everything, in one list.</p></div>
+  <ul class="list">
+    <li><a href="https://versesacross.com">Verses Across</a><span>Scripture study app, 16 languages</span><span>Live</span></li>
+    <li><a href="https://skiesacross.com">SkiesAcross</a><span>Astrology and tarot on NASA JPL data</span><span>Live</span></li>
+    <li><a href="https://libraryacross.com">Library Across</a><span>1,000+ public-domain classics, same codebase as Verses Across</span><span>Live</span></li>
+    <li><a href="https://cookingacross.com">CookingAcross</a><span>My recipes as a phone web app</span><span>Early</span></li>
+    <li><a href="https://e-knapp.com">E-Knapp LLC</a><span>My app studio's site</span><span>Live</span></li>
+    <li><a href="https://210thriftyninja.com">210 Thrifty Ninja</a><span>Storefront for my cousin's resale shop</span><span>Live</span></li>
+    <li><a href="https://resumesbyskylar.com">Resumes by Skylar</a><span>Site for my resume service</span><span>Live</span></li>
+    <li><a href="trading-bots.html">Paper-trading research bots</a><span>Case study</span><span>Running</span></li>
+    <li><a href="social-automation.html">Social automation</a><span>X, LinkedIn, Verses Across and SkiesAcross pages (case study)</span><span>Running</span></li>
+    <li><a href="https://soundcloud.com/skaimakes">SkAI music</a><span>Songs, mixes and videos</span><span>Released</span></li>
+    <li><span class="nolink">Dark-fantasy action RPG</span><span>Godot 4, original world and lore</span><span>Building</span></li>
+  </ul>
+</section>
+
+<section class="band about" id="about">
+  <img src="assets/skylar.jpg" alt="Skylar Knapp" width="200" height="200">
+  <div>
+    <h2>About</h2>
+    <p>Before building, I spent over four years in technical support at Teleperformance (General Motors account). I ranked #1 in my department, then supervised new agents and wrote the troubleshooting cheat sheet they trained on. After that I spent two years as an HVAC technician, so I know how a trade business runs from the inside.</p>
+    <p>What I'm good at isn't typing code. It's knowing what I want, describing it clearly, and refining it round after round until it works. I run my projects through my own LLC, which I set up myself: EIN, business banking, Stripe, email and domains.</p>
+    <p>I'm looking for implementation, solutions and AI automation roles: taking a customer's real process, setting the system up around it, and training the people who use it.</p>
+  </div>
+</section>
+
+<section class="band resume" id="resume">
+  <div class="head"><h2>Resume</h2><p>Take a look, then download it if you'd like a copy.</p></div>
+  <a class="rprev" href="assets/resume.pdf"><img src="assets/resume-preview.png" alt="Preview of Skylar Knapp's resume. Opens the full PDF."></a>
+  <a class="button" href="assets/resume.pdf">Download resume (PDF)</a>
+</section>
+
+<section class="band close" id="contact">
+  <h2>Let's <em>work together.</em></h2>
+  <p>Open to full-time implementation, solutions and AI automation roles, remote (US) or hybrid in the Charlotte area. Email <a href="mailto:skylar@skylarknapp.com">skylar@skylarknapp.com</a>.</p>
+  <p class="links"><a href="https://www.linkedin.com/in/skylarknapp">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/sknapp1991">GitHub <span aria-hidden="true">↗</span></a><a href="https://x.com/SkylarBuilds">X <span aria-hidden="true">↗</span></a></p>
+</section>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <p>&copy; <span id="year"></span> Skylar Knapp. Designed and built with Claude Code.</p>
-  </div>
-</footer>
+<footer class="band foot-site"><p>© 2026 Skylar Knapp. Built with Claude Code.</p><p>South Carolina</p></footer>
 
-<script src="js/main.js"></script>
+<script src="js/site.js"></script>
 </body>
 </html>
