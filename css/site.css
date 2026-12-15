@@ -1,7 +1,8 @@
 :root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#0f1215);--soft:light-dark(#f4f6f8,#161a1f);--ink:light-dark(#111820,#eef1f4);
-  --mute:light-dark(#4b5563,#a5adb8);--line:light-dark(#e0e5ea,#29303a);--acc:light-dark(#c2410c,#ff8a4c);
-  --deep:#10161d;
+  /* Wada No. 187 (Sanzo Wada, 1933; shared with e-knapp.com, which leads with the blue). Ratios: ink 13.3, muted 6.3+, accent 4.5+ */
+  --bg:light-dark(#f3f7fb,#02111d);--soft:light-dark(#e3eff8,#071b2a);--ink:light-dark(#1b2c39,#e7d3dc);
+  --mute:light-dark(#475867,#a3b2c1);--line:light-dark(#d3dfea,#1c2d3c);--acc:light-dark(#8d5a8f,#a76fa9);
+  --deep:#02111d;
   --serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,"Segoe UI",Roboto,Arial,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
