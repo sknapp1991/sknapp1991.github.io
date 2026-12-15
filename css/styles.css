@@ -1,16 +1,17 @@
 /* ---------- Design tokens ---------- */
+/* Wada No. 187, same as css/site.css (main page). */
 :root {
-  --bg: #F6F1E7;
-  --bg-alt: #EFE7D8;
-  --ink: #1C1A17;
-  --ink-soft: #55504A;
-  --accent: #C1502E;
-  --accent-ink: #FFFFFF;
-  --line: #DCD3C2;
-  --green: #2F4538;
+  --bg: #f3f7fb;
+  --bg-alt: #e3eff8;
+  --ink: #1b2c39;
+  --ink-soft: #475867;
+  --accent: #8d5a8f;
+  --accent-ink: #ffffff;
+  --line: #d3dfea;
+  --green: #005b8d;
 
-  --font-display: 'Bricolage Grotesque', Georgia, sans-serif;
-  --font-body: 'Work Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Source Serif 4', Georgia, serif;
+  --font-body: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
   --radius: 6px;
   --wrap: 1100px;
@@ -18,26 +19,26 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #1A1815;
-    --bg-alt: #221F1A;
-    --ink: #F3EEE3;
-    --ink-soft: #C2B9A8;
-    --accent: #E07A52;
-    --accent-ink: #1A1815;
-    --line: #3A352C;
-    --green: #8FB89C;
+    --bg: #02111d;
+    --bg-alt: #071b2a;
+    --ink: #e7d3dc;
+    --ink-soft: #a3b2c1;
+    --accent: #a76fa9;
+    --accent-ink: #02111d;
+    --line: #1c2d3c;
+    --green: #4e88b3;
   }
 }
 
 :root[data-theme="dark"] {
-  --bg: #1A1815;
-  --bg-alt: #221F1A;
-  --ink: #F3EEE3;
-  --ink-soft: #C2B9A8;
-  --accent: #E07A52;
-  --accent-ink: #1A1815;
-  --line: #3A352C;
-  --green: #8FB89C;
+  --bg: #02111d;
+  --bg-alt: #071b2a;
+  --ink: #e7d3dc;
+  --ink-soft: #a3b2c1;
+  --accent: #a76fa9;
+  --accent-ink: #02111d;
+  --line: #1c2d3c;
+  --green: #4e88b3;
 }
 
 /* ---------- Base ---------- */
